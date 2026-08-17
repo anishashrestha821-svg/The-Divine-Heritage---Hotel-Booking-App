@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Noto+Serif+Devanagari:wght@400;600;700&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-heading: 'Cinzel', serif;
+    --font-subheading: 'Playfair Display', serif;
+    --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-nepali: 'Noto Serif Devanagari', serif;
+
+    /* Authentic Nepali / Newari Heritage Palette */
+    --color-terracotta-dark: #66101F;
+    --color-terracotta: #7F1D1D;
+    --color-terracotta-light: #991B1B;
+    --color-crimson: #881337;
+    --color-marigold: #D97706;
+    --color-amber-gold: #F59E0B;
+    --color-brass: #C69214;
+    --color-brass-light: #DFB15B;
+    --color-wood-dark: #1C1512;
+    --color-wood-charcoal: #2A211D;
+    --color-parchment: #FAF7F2;
+    --color-parchment-warm: #F4ECE1;
+    --color-parchment-border: #E8DCCB;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-body);
+    background-color: var(--color-parchment);
+    color: #261C18;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-serif-royal {
+    font-family: var(--font-heading);
+  }
+
+  h4, h5, h6, .font-subheading {
+    font-family: var(--font-subheading);
+  }
+
+  .font-nepali {
+    font-family: var(--font-nepali);
+  }
+}
+
+/* Custom Nepali Newari Styling Utilities */
+.bg-parchment {
+  background-color: #FAF7F2;
+}
+
+.bg-parchment-warm {
+  background-color: #F5EFEB;
+}
+
+.bg-terracotta-gradient {
+  background: linear-gradient(135deg, #5B1117 0%, #7F1D1D 50%, #991B1B 100%);
+}
+
+.bg-royal-dark {
+  background: linear-gradient(145deg, #181210 0%, #261B16 60%, #36221C 100%);
+}
+
+.bg-gold-shimmer {
+  background: linear-gradient(135deg, #C69214 0%, #F59E0B 50%, #B45309 100%);
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #DFB15B 0%, #FBBF24 50%, #D97706 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-terracotta-gradient {
+  background: linear-gradient(135deg, #7F1D1D 0%, #B45309 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.border-newari {
+  border-color: #E2D4C3;
+}
+
+.shadow-royal {
+  box-shadow: 0 10px 30px -5px rgba(42, 27, 22, 0.08), 0 4px 10px -3px rgba(42, 27, 22, 0.04);
+}
+
+.shadow-royal-lg {
+  box-shadow: 0 20px 45px -10px rgba(42, 27, 22, 0.16), 0 8px 20px -4px rgba(42, 27, 22, 0.08);
+}
+
+/* Authentic Newari Brick Pattern */
+.pattern-brick {
+  background-color: #FAF7F2;
+  background-image: 
+    linear-gradient(rgba(127, 29, 29, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(127, 29, 29, 0.03) 1px, transparent 1px);
+  background-size: 32px 16px;
+}
+
+/* Glassmorphism for Newari Cards */
+.glass-newari {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(226, 212, 195, 0.85);
+}
+
+.glass-newari-dark {
+  background: rgba(28, 21, 18, 0.92);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(198, 146, 20, 0.3);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F4ECE1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C69214;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7F1D1D;
+}
